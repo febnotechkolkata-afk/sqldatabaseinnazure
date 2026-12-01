@@ -17,7 +17,7 @@ CREATE TABLE Students (
     StudentID INT PRIMARY KEY,
     FirstName VARCHAR(50) NOT NULL,
     LastName VARCHAR(50),
-    EnrollmentDate DATE
+    EnrollmentDate DATE );
 
 Insert a Single Row:
 
@@ -26,10 +26,10 @@ VALUES (1, 'user1', 'Sharma', '2026-12-01');
 
 ```
 docker hub :
-
+febnotechkolkata/azure-sql-email-app
 
 
 container instance
 
-);
+
 
