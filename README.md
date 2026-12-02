@@ -38,6 +38,16 @@ container instance
 # Cosmos:
  Cosmos DB account > Settings > Key
 
+## How to install python virtual environment in ubuntu
+```
+     sudo apt update
+     sudo apt install python3-venv
+     cd /path/to/your/project
+     python3 -m venv .venv
+     source .venv/bin/activate
+
+```
+
 pip install azure-cosmos
 
 ```
